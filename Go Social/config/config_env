@@ -1,0 +1,3 @@
+ADDR=
+PG_URL=postgres://username:password@host:port/database?sslmode=disable
+JWT_KEY=

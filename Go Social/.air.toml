@@ -1,0 +1,11 @@
+root = "."
+tmp_dir = "tmp"
+
+[build]
+cmd = "go build -o ./tmp/main.exe ./cmd/app"
+bin = "tmp/main.exe"
+include_ext = ["go"]
+exclude_dir = ["tmp", "scripts", "docs", "config"]
+
+[log]
+time = true
